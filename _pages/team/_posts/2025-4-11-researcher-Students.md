@@ -14,8 +14,8 @@ social:
     #orcid: https://orcid.org/
     #research-gate: https://www.researchgate.net/
 education:
- - Ph.D. student in Statistics, University of Connecticut
+ - Ph.D. candidate in Statistics, University of Connecticut
  - BS in Statistics, Beijing Normal University, 2023
 ---
 
-I joined the University of Connecticut in 2024 to pursue a PhD in Statistics. I hold a bachelor's degree in Statistics from Beijing Normal University. Currently, I am a research assistant working with Dr. Song on genomics research.
+I am a Ph.D. candidate in Statistics at the University of Connecticut, where I began my doctoral studies in 2024. I hold a bachelor's degree in Statistics from Beijing Normal University. Currently, I am a research assistant working with Dr. Song on genomics research.
