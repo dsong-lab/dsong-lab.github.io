@@ -23,10 +23,7 @@ layout: default
     </div>
     <div class="row text-center">
         <!-- Avatar -->
-        <img src="{{ site.url }}{{ site.baseurl }}/images/team/{{ page.image }}"
-             class="rounded-circle"
-             alt="{{ page.title }}"
-             style="filter: grayscale(0%); max-width: 200px;"/>
+        {% include member-portrait.html member=page size='member-portrait-profile' %}
 
         <!-- Name & Role -->
         <h1>{{ page.title }}</h1>

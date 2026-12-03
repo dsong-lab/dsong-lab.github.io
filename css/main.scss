@@ -377,6 +377,30 @@ figcaption {
   text-decoration: none;
 }
 
+.member-portrait {
+  aspect-ratio: 1;
+  border-radius: 6px;
+  display: inline-block;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+  vertical-align: top;
+  width: 120px;
+}
+
+.member-portrait img {
+  height: auto;
+  left: var(--portrait-left);
+  max-width: none;
+  position: absolute;
+  top: var(--portrait-top);
+  width: var(--portrait-width);
+}
+
+.member-portrait-profile {
+  width: 200px;
+}
+
 .site-main .member-role {
   font-size: $type-body;
   font-weight: 400;

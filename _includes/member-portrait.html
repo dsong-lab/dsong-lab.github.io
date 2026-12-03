@@ -1,0 +1,4 @@
+{% assign portrait = include.member %}
+<div class="member-portrait {{ include.size }}" style="--portrait-width: {{ portrait.portrait_width | default: 100 }}%; --portrait-left: {{ portrait.portrait_left | default: 0 }}%; --portrait-top: {{ portrait.portrait_top | default: 0 }}%;">
+  <img src="{{ site.baseurl }}/images/team/{{ portrait.image }}" alt="{{ portrait.title | escape }}" loading="lazy" />
+</div>

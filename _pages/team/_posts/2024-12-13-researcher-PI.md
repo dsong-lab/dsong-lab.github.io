@@ -3,6 +3,9 @@ layout: member
 category: pi
 title: Dongyuan Song
 image: DongyuanSong.jpg
+portrait_width: 214.286
+portrait_left: -78.571
+portrait_top: -50
 role: Principal Investigator
 highestedu: Ph.D. in Bioinformatics, UCLA
 permalink: 'team/Dongyuan/'
