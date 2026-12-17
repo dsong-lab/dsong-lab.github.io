@@ -2,10 +2,7 @@
 layout: member
 category: alumni
 title: Su Xu
-image: SuXu.jpg
-portrait_width: 214.286
-portrait_left: -82.143
-portrait_top: -73.214
+image: SuXu-headshot.webp
 role: Former Postdoctoral Fellow
 permalink: 'team/SuXu/'
 social:

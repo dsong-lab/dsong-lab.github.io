@@ -2,10 +2,7 @@
 layout: member
 category: student
 title: Yuxin Yin
-image: YuxinYin.jpg
-portrait_width: 214.286
-portrait_left: -89.286
-portrait_top: -75
+image: YuxinYin-headshot.webp
 role: PhD student in Biomedical Science
 permalink: 'team/YuxinYin/'
 social:

@@ -2,10 +2,7 @@
 layout: member
 category: alumni
 title: Aya Amoudi
-image: AyaAmoudi.jpg
-portrait_width: 272.727
-portrait_left: -127.273
-portrait_top: -106.818
+image: AyaAmoudi-headshot.webp
 role: Former Undergraduate Student
 permalink: 'team/AyaAmoudi/'
 social:

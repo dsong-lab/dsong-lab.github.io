@@ -2,10 +2,7 @@
 layout: member
 category: student
 title: Yu Wang
-image: YuWang.jpg
-portrait_width: 214.286
-portrait_left: -85.714
-portrait_top: -64.286
+image: YuWang-headshot.webp
 role: PhD Candidate in Statistics
 permalink: 'team/YuWang/'
 social:

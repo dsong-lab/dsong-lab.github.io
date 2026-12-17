@@ -15,7 +15,7 @@ Our lab studies data science problems in genomics, combining *bioinformatics*, *
 </div>
 
 <div class="research-feature-image">
-  <img src="{{ site.baseurl }}/images/research/scDesign3_example.png" alt="scDesign3 simulation workflow example">
+  <img src="{{ site.baseurl }}/images/research/scDesign3_example.webp" alt="scDesign3 simulation workflow example">
 </div>
 
 </div>
@@ -29,7 +29,7 @@ Recently, we developed [spCorr (Genome Research, 2026)](https://github.com/chexj
 </div>
 
 <div class="research-feature-image">
-  <img src="{{ site.baseurl }}/images/research/ClusterDE_cartoon.png" alt="ClusterDE post-clustering differential expression testing cartoon">
+  <img src="{{ site.baseurl }}/images/research/ClusterDE_cartoon.webp" alt="ClusterDE post-clustering differential expression testing cartoon">
 </div>
 
 </div>
@@ -42,7 +42,7 @@ Recently, we developed [spCorr (Genome Research, 2026)](https://github.com/chexj
 </div>
 
 <div class="research-feature-image">
-  <img src="{{ site.baseurl }}/images/research/scSampler_example.png" alt="scSampler diversity-preserving cell subsampling example">
+  <img src="{{ site.baseurl }}/images/research/scSampler_example.webp" alt="scSampler diversity-preserving cell subsampling example">
 </div>
 
 </div>

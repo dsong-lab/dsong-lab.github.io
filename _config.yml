@@ -24,6 +24,9 @@ exclude:
   - README.md
   - images/slider/DS Lab @ UConn Health - Research.html
   - images/slider/DS Lab @ UConn Health - Research_files
+  # Archive photos; the team page and profile use the square headshot.
+  - images/team/5666418a-104b-487b-890f-ecf313d6d340.jpg
+  - images/team/AaryaDalal.png
 
 include:
   - .htaccess
