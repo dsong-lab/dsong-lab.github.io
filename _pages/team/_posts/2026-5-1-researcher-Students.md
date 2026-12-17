@@ -2,10 +2,7 @@
 layout: member
 category: student
 title: Aarya Dalal
-image: 5666418a-104b-487b-890f-ecf313d6d340.jpg
-portrait_width: 428.4
-portrait_left: -164
-portrait_top: -270
+image: AaryaDalal-headshot.jpg
 role: Undergraduate Student
 permalink: 'team/AaryaDalal/'
 education:
