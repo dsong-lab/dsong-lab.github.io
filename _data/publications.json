@@ -5,6 +5,9 @@
     "container-title": "Nature Genetics",
     "DOI": "10.1038/s41588-026-02821-6",
     "URL": "https://doi.org/10.1038/s41588-026-02821-6",
+    "volume": "58",
+    "issue": "11",
+    "page": "2972-2983",
     "author": [
       {
         "family": "He",
@@ -72,6 +75,9 @@
     "container-title": "Nature Methods",
     "DOI": "10.1038/s41592-026-03289-2",
     "URL": "https://doi.org/10.1038/s41592-026-03289-2",
+    "volume": "23",
+    "issue": "12",
+    "page": "2479-2489",
     "author": [
       {
         "family": "Hemminger",
@@ -166,6 +172,8 @@
         ]
       ]
     },
+    "volume": "17",
+    "issue": "12",
     "page": "101762",
     "abstract": "This review organizes 16 methods for estimating cellular differentiation potential from single-cell RNA sequencing into average-based, entropy-based, and knowledge-based categories. Unified mathematical notation clarifies their assumptions, relationships, and practical requirements. The review emphasizes the need for community benchmarks and sensitivity analyses to evaluate stability and generalizability."
   },
@@ -285,6 +293,44 @@
       ]
     },
     "ISSN": "1471-2164"
+  },
+  {
+    "type": "journal-article",
+    "title": "ClusterDE: A Statistical Software Package for Removing Double-Dipping Bias in Post-Clustering Differential Expression Analysis",
+    "container-title": "Journal of Computational Biology",
+    "DOI": "10.1177/15578666251383562",
+    "URL": "https://doi.org/10.1177/15578666251383562",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "Christy"
+      },
+      {
+        "family": "Song",
+        "given": "Dongyuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Siqi"
+      },
+      {
+        "family": "Li",
+        "given": "Jingyi Jessica",
+        "corresponding": true
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1
+        ]
+      ]
+    },
+    "volume": "33",
+    "issue": "1",
+    "page": "36-42",
+    "abstract": "This software article describes the ClusterDE R package and illustrates its use for marker-gene testing after clustering single-cell or spatial transcriptomics data."
   },
   {
     "id": "http://zotero.org/users/16008677/items/ZU6ETMB3",

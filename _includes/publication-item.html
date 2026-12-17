@@ -19,6 +19,7 @@
     <div class="publication-meta">
       {% if venue %}<span>{{ venue | escape }}</span>{% endif %}
       {% if year %}<span>{{ year }}</span>{% endif %}
+      {% if publication.accepted_by %}<span>Accepted by <em>{{ publication.accepted_by | escape }}</em></span>{% endif %}
     </div>
   </div>
 

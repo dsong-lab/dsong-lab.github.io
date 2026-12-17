@@ -1,3 +1,15 @@
+- date: 12/16/2026
+  title: "ClusterDE accepted by Nature Biotechnology"
+  tags:
+    - pub
+  content: Our <a href="https://www.biorxiv.org/content/10.1101/2023.07.21.550107v3">ClusterDE manuscript</a> has been accepted for publication in *Nature Biotechnology*. The study uses synthetic controls to validate clusters and identify marker features across single-cell, spatial, and population-scale omics datasets.
+
+- date: 12/05/2026
+  title: "Our spDecon preprint is now available"
+  tags:
+    - pub
+  content: Our <a href="https://doi.org/10.64898/2026.12.03.771269">spDecon preprint</a> is now available on *bioRxiv*. It presents a unified model for estimating cell-type mixtures in spatial omics data, with or without reference profiles.
+
 - date: 09/28/2026
   title: "Our spEnhance preprint is now available"
   tags:

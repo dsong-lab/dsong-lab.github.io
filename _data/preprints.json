@@ -1,6 +1,42 @@
 [
   {
     "type": "posted-content",
+    "title": "spDecon: a simple, unified model for spatial omics deconvolution",
+    "container-title": "bioRxiv",
+    "DOI": "10.64898/2026.12.03.771269",
+    "URL": "https://doi.org/10.64898/2026.12.03.771269",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Su"
+      },
+      {
+        "family": "Li",
+        "given": "Shuaiqi"
+      },
+      {
+        "family": "Li",
+        "given": "Shaoyu"
+      },
+      {
+        "family": "Song",
+        "given": "Dongyuan",
+        "corresponding": true
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ]
+    },
+    "abstract": "spDecon estimates the mix of cell populations in spatial omics measurements. The same model supports analyses with or without reference profiles and can combine information from histology, multiple tissue sections, or paired molecular assays."
+  },
+  {
+    "type": "posted-content",
     "title": "Trustworthy super-resolution reconstruction across spatial omics modalities",
     "container-title": "bioRxiv",
     "DOI": "10.64898/2026.09.25.754471",
@@ -90,6 +126,104 @@
       ]
     },
     "abstract": "Comparative spatial-omics studies require accurate alignment across samples and modalities, yet residual mismatches can create false differential-expression signals. spAlignDE combines structure-guided diffeomorphic registration with mismatch-aware local differential expression, supporting spatial transcriptomics, spatial ATAC-seq, histology, and anatomical atlases without requiring shared molecular features. Across cross-sample and cross-modal benchmarks, it provides scalable alignment while improving false-discovery control in downstream analyses."
+  },
+  {
+    "type": "posted-content",
+    "title": "Synthetic Control Enables Reliable Cluster Validation and Marker Discovery in Omics Data: From Single-Cell and Spatial to Population-Scale",
+    "container-title": "bioRxiv",
+    "accepted_by": "Nature Biotechnology",
+    "DOI": "10.1101/2023.07.21.550107",
+    "URL": "https://doi.org/10.1101/2023.07.21.550107",
+    "author": [
+      {
+        "family": "Song",
+        "given": "Dongyuan",
+        "co_first_author": true
+      },
+      {
+        "family": "Chen",
+        "given": "Siqi",
+        "co_first_author": true
+      },
+      {
+        "family": "Lee",
+        "given": "Christy",
+        "co_first_author": true
+      },
+      {
+        "family": "Wang",
+        "given": "Changhu",
+        "co_first_author": true
+      },
+      {
+        "family": "Liu",
+        "given": "Pan",
+        "co_first_author": true
+      },
+      {
+        "family": "Yang",
+        "given": "Yiwen",
+        "co_first_author": true
+      },
+      {
+        "family": "Li",
+        "given": "Kexin"
+      },
+      {
+        "family": "Cen",
+        "given": "Yihui"
+      },
+      {
+        "family": "Yan",
+        "given": "Guanao"
+      },
+      {
+        "family": "Wang",
+        "given": "Qingyang"
+      },
+      {
+        "family": "Ge",
+        "given": "Xinzhou"
+      },
+      {
+        "family": "Wang",
+        "given": "Weijian"
+      },
+      {
+        "family": "Wen",
+        "given": "Tanye"
+      },
+      {
+        "family": "Shams",
+        "given": "Daniel"
+      },
+      {
+        "family": "Sankaran",
+        "given": "Kris"
+      },
+      {
+        "family": "Konstantinides",
+        "given": "Nikos"
+      },
+      {
+        "family": "Li",
+        "given": "Wei"
+      },
+      {
+        "family": "Li",
+        "given": "Jingyi Jessica"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          26
+        ]
+      ]
+    },
+    "abstract": "ClusterDE uses synthetic controls to test whether clusters are distinct and identify marker features while accounting for the bias caused by using the same data for clustering and testing. The revised study applies the approach to single-cell, spatial, and population-scale omics data."
   },
   {
     "type": "posted-content",

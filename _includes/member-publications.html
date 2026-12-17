@@ -47,6 +47,7 @@
             {% include publication-authors.html authors=member_paper.author lab_members=current_lab_members compact=true profile_name=member_name %}{% if member_year %} ({{ member_year }}){% endif %}.
             <a class="member-publication-title" href="https://doi.org/{{ member_doi }}" target="_blank" rel="noopener noreferrer">{{ member_paper.title | escape }}</a>.
             <em>{{ member_venue | escape }}</em>{% if member_paper.volume %} {{ member_paper.volume | escape }}{% endif %}{% if member_paper.issue %}({{ member_paper.issue | escape }}){% endif %}{% if member_paper.page %}{% if member_paper.volume %}: {% else %}, {% endif %}{{ member_paper.page | escape }}{% endif %}.
+            {% if member_paper.accepted_by %}Accepted by <em>{{ member_paper.accepted_by | escape }}</em>.{% endif %}
           </li>
         {% endfor %}
       </ul>
